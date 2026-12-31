@@ -2,9 +2,9 @@
 /*
 Plugin Name: PHP Version
 Description: You can able to see the current PHP version in WordPress admin dashboard widget.
-Version: 1.0.9
+Version: 1.0.10
 Author: Mazedul Islam
-Author URI: https://www.mazedit.com/mazedulislam
+Author URI: https://www.linkedin.com/in/mazedulislam27/
 Tags: php version, PHP Version, mazedulislam27
 */
 function mzd_pvw_enqueue_script( $pvw) {
